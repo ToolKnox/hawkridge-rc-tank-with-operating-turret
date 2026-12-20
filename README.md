@@ -273,6 +273,8 @@ Set the belt and drum motor speeds and the sensor positions so the belt moves on
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-rc-tank-with-operating-turret/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=rc-tank-with-operating-turret)
 - [Bill of Material (PDF)](docs/3D%20Printed%20ESP32%20RC%20Tank%20with%20Adjustable%20Suspension%20and%20Blaster%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/3D%20Printed%20ESP32%20RC%20Tank%20with%20Adjustable%20Suspension%20and%20Blaster%20-%20Build%20Guide.pdf)
 
