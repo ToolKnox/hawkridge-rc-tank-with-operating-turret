@@ -1,0 +1,4 @@
+Instructables licence field: Attribution (by) - https://creativecommons.org/licenses/by/4.0/
+Article: https://www.instructables.com/3D-Printed-DIY-Remote-Controlled-Tank-With-Operati/ by TRDB (Thomas Boehm; GitHub TRD-B).
+Covers the article text, the attached STEP files, the three Arduino sketches, the pin lists and the author photos.
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode.txt
